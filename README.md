@@ -2,14 +2,19 @@
 
 A real-time chat application built with the MERN stack and Socket.IO. Sign up, find other users, chat with them instantly, share images, and see who's online — all in real time.
 
-🔗 **Live Demo:** [https://your-live-project-link.com](https://your-live-project-link.com)
+🔗 **Live Demo:** [LotusChat](https://lotuschat-frontend.onrender.com/)
 
 ## Demo
 
 <p align="center">
-  <img src="./demo/screenshot1.png" alt="LotusChat Screenshot 1" width="32%" />
-  <img src="./demo/screenshot2.png" alt="LotusChat Screenshot 2" width="32%" />
-  <img src="./demo/screenshot3.png" alt="LotusChat Screenshot 3" width="32%" />
+  <img width="270" alt="Screenshot (378)" src="https://github.com/user-attachments/assets/dd2bb0eb-3b4c-4c64-920b-01211d32d01e" />
+  <img width="270" alt="Screenshot (379)" src="https://github.com/user-attachments/assets/303bff0b-0e90-45d0-b94a-d489acb5b149" />
+  <img width="270" alt="Screenshot (377)" src="https://github.com/user-attachments/assets/8b1642f1-cf69-4dd6-8dd2-c1467b731ebb" />
+</p>
+<p align="center">
+<img width="300" alt="Screenshot (373)" src="https://github.com/user-attachments/assets/e93e7971-5d0d-45ef-a5a6-53ec6326f93d" />
+<img width="300" alt="Screenshot (376)" src="https://github.com/user-attachments/assets/ceeb8678-8dd1-4911-9d9f-1d622cf7aa9b" />
+
 </p>
 
 ## Features
