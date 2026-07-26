@@ -2,7 +2,7 @@
 
 A real-time chat application built with the MERN stack and Socket.IO. Sign up, find other users, chat with them instantly, share images, and see who's online — all in real time.
 
-🔗 **Live Demo:** [LotusChat](https://lotuschat-frontend.onrender.com/)
+🔗 **Live** [LotusChat](https://lotuschat-frontend.onrender.com/)
 
 ## Demo
 
